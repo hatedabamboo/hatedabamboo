@@ -11,11 +11,11 @@ You a fan of old-school browser MMO strategy games in OGame style? Check out my 
 ### My latest blog posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Advent of Sysadmin 2026](https://notes.hatedabamboo.me/advent-of-sysadmin-2026/)
 - [Testing Terraform with AWS Emulator](https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/)
 - [RDS-Style Point-in-Time Recovery for Self-Hosted PostgreSQL](https://notes.hatedabamboo.me/pitr-for-self-hosted-postgres/)
 - [AWS Lambda MicroVMs](https://notes.hatedabamboo.me/aws-lambda-microvms/)
 - [Zero to llama.cpp: Run Local LLMs on Windows with AMD GPUs](https://notes.hatedabamboo.me/llama-cpp-on-amd-windows/)
-- [Project: bumpflow](https://notes.hatedabamboo.me/project-bumpflow/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Some fancy statistics
